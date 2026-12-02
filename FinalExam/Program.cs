@@ -6,7 +6,7 @@
  */
 
 //Calls
-/*
+
 Question1();
 System.Console.WriteLine();
 
@@ -48,12 +48,12 @@ System.Console.WriteLine();
 
 Question14();
 System.Console.WriteLine();
-*/
+
 Question15();
 System.Console.WriteLine();
 
 //Methods
-/*
+
 static void Question1()
 {
     System.Console.WriteLine("Good luck on the final exam!");
@@ -277,7 +277,7 @@ static void Question14()
     System.Console.WriteLine($"Full name: {fullName}");
     System.Console.WriteLine($"Letters in name: {nameLength}");
 }
-*/
+
 
 string projectFolder = Path.GetFullPath(
 Path.Combine(AppContext.BaseDirectory, "..", "..", ".."));
